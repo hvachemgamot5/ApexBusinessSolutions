@@ -5,7 +5,7 @@ import "./globals.css";
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
-const siteUrl = "https://apex-business-solutions.vercel.app";
+ const siteUrl = "https://apexbusinesssolutions.netlify.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
