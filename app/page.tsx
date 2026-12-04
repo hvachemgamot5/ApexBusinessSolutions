@@ -85,7 +85,7 @@ export default function Home() {
                 ))}
               </div>
               <div className="mt-4 rounded-2xl bg-blue-600 p-5">
-                <p className="text-sm text-blue-100">Business focus</p>
+                <p className="text-sm text-white">Business focus</p>
                 <p className="mt-1 text-2xl font-black">Accurate records → useful reports</p>
               </div>
             </div>
@@ -384,13 +384,13 @@ export default function Home() {
           </p>
           <div className="mt-3 flex flex-col gap-3 text-center text-sm text-slate-300 sm:flex-row sm:items-center sm:text-left">
             <p>Phone: <a href="tel:+919799040105" className="font-semibold text-blue-300 underline underline-offset-4 hover:text-white" aria-label="Call Apex Business Solutions">+91 *******0105</a></p>
-            <a href="https://wa.me/919799040105?text=Hello%20Apex%20Business%20Solutions%2C%20I%20am%20interested%20in%20your%20bookkeeping%20services.%20Could%20you%20please%20share%20more%20details%20about%20your%20services%20and%20pricing%3F" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-xl bg-green-600 px-5 py-3 font-bold text-white hover:bg-green-500">Message us on WhatsApp</a>
+            <a href="https://wa.me/919799040105?text=Hello%20Apex%20Business%20Solutions%2C%20I%20am%20interested%20in%20your%20bookkeeping%20services.%20Could%20you%20please%20share%20more%20details%20about%20your%20services%20and%20pricing%3F" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-xl bg-green-700 px-5 py-3 font-bold text-white hover:bg-green-500">Message us on WhatsApp</a>
           </div>
-          <p className="mt-8 text-sm text-slate-500">Portfolio examples are practice/demo projects unless specifically stated otherwise.</p>
+          <p className="mt-8 text-sm text-slate-400">Portfolio examples are practice/demo projects unless specifically stated otherwise.</p>
         </div>
       </section>
 
-      <footer className="bg-black px-5 py-8 text-slate-500">
+      <footer className="bg-black px-5 py-8 text-slate-400">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 text-sm sm:flex-row sm:items-center sm:justify-between">
           <p className="font-bold text-white">Apex Business Solutions</p>
           <div className="flex flex-wrap items-center gap-4">
