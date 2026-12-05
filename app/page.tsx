@@ -30,6 +30,7 @@ export default function Home() {
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3 text-sm font-semibold">
             <a href="#services" className="hover:text-blue-700">Services</a>
             <a href="#pricing" className="hover:text-blue-700">Pricing</a>
+            <a href="/shop" className="hover:text-blue-700">Shop</a>
             <a href="#portfolio" className="hover:text-blue-700">Portfolio</a>
             <a href="#about" className="hover:text-blue-700">About</a>
             <a href="#contact" className="rounded-full bg-blue-700 px-5 py-2.5 text-white hover:bg-blue-800">Contact</a>
