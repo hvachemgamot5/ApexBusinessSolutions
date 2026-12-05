@@ -1,4 +1,5 @@
 import ContactEnquiryForm from "./contact-enquiry-form";
+import Image from "next/image";
 
 const services = [
   { title: "Monthly Bookkeeping", text: "Accurate transaction recording and organized books for better day-to-day visibility." },
@@ -31,6 +32,7 @@ export default function Home() {
             <a href="#services" className="hover:text-blue-700">Services</a>
             <a href="#pricing" className="hover:text-blue-700">Pricing</a>
             <a href="#portfolio" className="hover:text-blue-700">Portfolio</a>
+            <a href="#marketplace" className="hover:text-blue-700">Marketplace</a>
             <a href="#about" className="hover:text-blue-700">About</a>
             <a href="#contact" className="rounded-full bg-blue-700 px-5 py-2.5 text-white hover:bg-blue-800">Contact</a>
           </div>
@@ -254,11 +256,11 @@ export default function Home() {
           <div className="mt-10 rounded-2xl bg-slate-50 p-6 text-sm leading-7 text-slate-600">
             <h3 className="font-bold text-slate-900">Pricing information</h3>
             <ul className="mt-3 list-disc space-y-1 pl-5">
-              <li>Introductory starting prices for our first clients; final fees depend on transaction volume, account numbers and bookkeeping complexity.</li>
-              <li>Packages cover one business entity and the stated monthly limits. Additional accounts, entities or work are quoted separately.</li>
+              <li>Introductory starting prices for our first clients; final fees depend on transaction volume, account numbers, and bookkeeping complexity.</li>
+              <li>Packages cover one business entity and the stated monthly limits. Additional accounts, entities, or work are quoted separately.</li>
               <li>Historical cleanup and catch-up work require a separate quotation.</li>
-              <li>Accounting software subscriptions are paid separately by the client.</li>
-              <li>Payroll processing, tax filing, statutory audit and legal services are not included.</li>
+              <li> The client pays accounting software subscriptions separately.</li>
+              <li>Payroll processing, tax filing, statutory audit, and legal services are not included.</li>
               <li>Applicable taxes, if any, are additional.</li>
               <li>Scope and deliverables will be agreed before work begins.</li>
             </ul>
@@ -271,7 +273,52 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <section id="marketplace" className="bg-slate-50 px-5 py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="max-w-3xl">
+            <p className="text-sm font-bold uppercase tracking-[.2em] text-blue-700">Apex Marketplace</p>
+            <h2 className="mt-3 text-4xl font-black tracking-tight sm:text-5xl">
+              Useful digital products for your business.
+            </h2>
+            <p className="mt-5 text-lg leading-8 text-slate-600">
+              Practical tools and resources designed to help small businesses organize their work and finances.
+            </p>
+          </div>
 
+          <div className="mt-12 grid gap-8 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:grid-cols-2 md:items-center md:p-8">
+            <div className="overflow-hidden rounded-2xl bg-slate-100">
+              <Image
+                src="/products/Business%20Bookkeeping%20Toolkit%20Banner.png"
+                alt="Business Bookkeeping Toolkit"
+                width={1200}
+                height={675}
+                className="h-auto w-full object-cover"
+              />
+            </div>
+
+            <div>
+              <p className="text-sm font-bold uppercase tracking-wider text-blue-700">
+                APEX-DIG-001 · Digital product
+              </p>
+              <h3 className="mt-4 text-3xl font-black text-slate-950">
+                Business Bookkeeping Toolkit
+              </h3>
+              <p className="mt-4 leading-7 text-slate-600">
+                A practical bookkeeping spreadsheet for small businesses to organize income, expenses, customers, suppliers and financial activity.
+              </p>
+              <p className="mt-6 text-3xl font-black text-slate-950">
+                ₹499 <span className="text-sm font-medium text-slate-500">one-time</span>
+              </p>
+              <span className="mt-5 inline-flex rounded-full bg-amber-100 px-4 py-2 text-sm font-bold text-amber-800">
+                Coming Soon
+              </span>
+              <p className="mt-4 text-sm leading-6 text-slate-500">
+                Digital download. Availability and payment options will be announced soon.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
       <section id="about" className="px-5 py-24">
         <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-2 lg:items-center">
           <div>
